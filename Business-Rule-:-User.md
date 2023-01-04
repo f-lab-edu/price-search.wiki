@@ -13,12 +13,12 @@
 |8|x|x|x|x|성별|gender|VARCHAR(6)|||
 |9|x|x|x|x|전화번호|tel|VARCHAR(255)|||
 |10|x|x|x|x|이메일|email|VARCHAR(255)|||
-|11|x|x|x|x|주소|address|VARCHAR(255)|||
+|11|x|x|x|o|주소|address|VARCHAR(255)|||
 |12|x|x|x|x|가입일|registrationDate|TIMESTAMP|||
 |13|x|x|x|x|약관동의여부|termsAgreeYn|CHAR(1)|||
 |14|x|x|x|x|약관동의일시|termsAgreeDate|TIMESTAMP|||
-|15|x|x|x|x|휴면일시|dormantDate|TIMESTAMP|||
-|16|x|x|x|x|탈퇴일시|withdrawalDate|TIMESTAMP|||
+|15|x|x|x|o|휴면일시|dormantDate|TIMESTAMP|||
+|16|x|x|x|o|탈퇴일시|withdrawalDate|TIMESTAMP|||
 |17|x|x|x|x|유저상태|userStatus|VARCHAR(255)|||
 |18|x|x|x|x|최종수정일|lastUpdateDate|TIMESTAMP|||
 
