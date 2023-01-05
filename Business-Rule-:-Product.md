@@ -45,7 +45,7 @@ POST http://localhost:8080/products/registration
 
 ## 상품 조회
 - 사용자들의 리스트에 담겼던 전체 상품들의 정보를 조회한다.
-- 인덱싱 
+- 페이징 처리 통해 
 ### 입력
 - 조회하고자 하는 상품의 정보(name, description) optional 입력
 ### 출력
